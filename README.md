@@ -10,7 +10,7 @@
 - [Aergia](https://github.com/las-r/aergia), a minimalist and lightweight programming language.
 - [Micro](https://github.com/las-r/micro), a small yet powerful scripting language made to be learned and extended.
 
-I primarily use Python and Julia, but I'm also familiar with JavaScript and Lua. I'm learning Haskell and have some experience programming microcontrollers in C and MicroPython.
+I primarily use Python or TypeScript, but I'm also familiar with Lua and Julia. I'm learning Haskell and have some experience programming microcontrollers in C and MicroPython.
 
 You can view the full chronological index of my languages and architectures [here](https://las-r.dev/langs/).  
 You can view my blog [here](https://las-r.dev/blog/).
