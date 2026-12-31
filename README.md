@@ -6,9 +6,9 @@
 - Creating systems in constrained environments
 
 #### Selected Works
-- [Xi](https://github.com/las-r/xi), a 6-bit CPU made fully in Minecraft redstone (with a custom instruction set!).
+- [Xi](https://github.com/las-r/xi), a custom 6-bit CPU made fully in Minecraft redstone.
+- [Micro](https://github.com/las-r/micro), a small language ecosystem made to be learned and extended.
 - [Aergia](https://github.com/las-r/aergia), a minimalist and lightweight programming language.
-- [Micro](https://github.com/las-r/micro), a small yet powerful scripting language made to be learned and extended.
 
 I primarily use Python or TypeScript, but I'm also familiar with Lua and Julia. I'm learning Haskell and have some experience programming microcontrollers in C and MicroPython.
 
